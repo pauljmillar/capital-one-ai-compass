@@ -1,0 +1,152 @@
+[
+  {
+    "id": "alpha",
+    "name": "Team Alpha",
+    "engineers": 14,
+    "status": "healthy",
+    "topUseCase": "Test Generation",
+    "topUseCaseShare": 0.34,
+    "currentSprint": {
+      "aiAdoption": 0.89,
+      "prCycleTimeHours": 4.2,
+      "prCycleTimeDelta": -0.28,
+      "deployFrequency": 8.1,
+      "reworkRate": 0.04,
+      "prsPerEngineer": 6.8,
+      "aiUsage": {
+        "codeCompletion": 0.34,
+        "testGeneration": 0.34,
+        "codeReview": 0.18,
+        "incidentTriage": 0.08,
+        "architectureReview": 0.06
+      }
+    },
+    "history": [
+      { "sprint": 17, "aiAdoption": 0.12, "prCycleTimeHours": 7.8, "reworkRate": 0.09, "deployFrequency": 4.1 },
+      { "sprint": 18, "aiAdoption": 0.28, "prCycleTimeHours": 7.4, "reworkRate": 0.08, "deployFrequency": 4.6 },
+      { "sprint": 19, "aiAdoption": 0.41, "prCycleTimeHours": 6.9, "reworkRate": 0.07, "deployFrequency": 5.2 },
+      { "sprint": 20, "aiAdoption": 0.55, "prCycleTimeHours": 6.1, "reworkRate": 0.07, "deployFrequency": 5.9 },
+      { "sprint": 21, "aiAdoption": 0.68, "prCycleTimeHours": 5.5, "reworkRate": 0.06, "deployFrequency": 6.6 },
+      { "sprint": 22, "aiAdoption": 0.78, "prCycleTimeHours": 4.9, "reworkRate": 0.05, "deployFrequency": 7.2 },
+      { "sprint": 23, "aiAdoption": 0.84, "prCycleTimeHours": 4.5, "reworkRate": 0.05, "deployFrequency": 7.7 },
+      { "sprint": 24, "aiAdoption": 0.89, "prCycleTimeHours": 4.2, "reworkRate": 0.04, "deployFrequency": 8.1 }
+    ],
+    "notableMoments": [
+      { "status": "success", "sprint": 24, "text": "Test generation saved est. 18 hrs across team (31 test files auto-drafted)" },
+      { "status": "warning", "sprint": 23, "text": "Rework spike: 3 PRs reverted; AI-suggested code not caught in review" },
+      { "status": "info", "sprint": 22, "text": "First sprint where >50% of engineers used AI for architecture review" }
+    ]
+  },
+  {
+    "id": "beta",
+    "name": "Team Beta",
+    "engineers": 18,
+    "status": "watch",
+    "topUseCase": "Code Review Assist",
+    "topUseCaseShare": 0.29,
+    "currentSprint": {
+      "aiAdoption": 0.61,
+      "prCycleTimeHours": 7.8,
+      "prCycleTimeDelta": -0.08,
+      "deployFrequency": 5.2,
+      "reworkRate": 0.11,
+      "prsPerEngineer": 4.4,
+      "aiUsage": {
+        "codeCompletion": 0.42,
+        "testGeneration": 0.16,
+        "codeReview": 0.29,
+        "incidentTriage": 0.08,
+        "architectureReview": 0.05
+      }
+    },
+    "history": [
+      { "sprint": 17, "aiAdoption": 0.08, "prCycleTimeHours": 9.2, "reworkRate": 0.14, "deployFrequency": 3.8 },
+      { "sprint": 18, "aiAdoption": 0.18, "prCycleTimeHours": 9.0, "reworkRate": 0.13, "deployFrequency": 3.9 },
+      { "sprint": 19, "aiAdoption": 0.29, "prCycleTimeHours": 8.8, "reworkRate": 0.13, "deployFrequency": 4.2 },
+      { "sprint": 20, "aiAdoption": 0.38, "prCycleTimeHours": 8.6, "reworkRate": 0.12, "deployFrequency": 4.5 },
+      { "sprint": 21, "aiAdoption": 0.46, "prCycleTimeHours": 8.4, "reworkRate": 0.12, "deployFrequency": 4.7 },
+      { "sprint": 22, "aiAdoption": 0.52, "prCycleTimeHours": 8.2, "reworkRate": 0.12, "deployFrequency": 4.9 },
+      { "sprint": 23, "aiAdoption": 0.57, "prCycleTimeHours": 8.0, "reworkRate": 0.11, "deployFrequency": 5.0 },
+      { "sprint": 24, "aiAdoption": 0.61, "prCycleTimeHours": 7.8, "reworkRate": 0.11, "deployFrequency": 5.2 }
+    ],
+    "notableMoments": [
+      { "status": "info", "sprint": 24, "text": "Adoption climbed above 60% for the first time" },
+      { "status": "warning", "sprint": 22, "text": "Rework rate flat — review process not catching AI-introduced regressions" }
+    ]
+  },
+  {
+    "id": "gamma",
+    "name": "Team Gamma",
+    "engineers": 15,
+    "status": "atrisk",
+    "topUseCase": "Code Completion",
+    "topUseCaseShare": 0.61,
+    "currentSprint": {
+      "aiAdoption": 0.44,
+      "prCycleTimeHours": 9.1,
+      "prCycleTimeDelta": 0.03,
+      "deployFrequency": 3.8,
+      "reworkRate": 0.17,
+      "prsPerEngineer": 3.1,
+      "aiUsage": {
+        "codeCompletion": 0.61,
+        "testGeneration": 0.10,
+        "codeReview": 0.14,
+        "incidentTriage": 0.10,
+        "architectureReview": 0.05
+      }
+    },
+    "history": [
+      { "sprint": 17, "aiAdoption": 0.06, "prCycleTimeHours": 9.6, "reworkRate": 0.16, "deployFrequency": 3.4 },
+      { "sprint": 18, "aiAdoption": 0.14, "prCycleTimeHours": 9.4, "reworkRate": 0.16, "deployFrequency": 3.5 },
+      { "sprint": 19, "aiAdoption": 0.21, "prCycleTimeHours": 9.3, "reworkRate": 0.16, "deployFrequency": 3.6 },
+      { "sprint": 20, "aiAdoption": 0.28, "prCycleTimeHours": 9.2, "reworkRate": 0.16, "deployFrequency": 3.6 },
+      { "sprint": 21, "aiAdoption": 0.33, "prCycleTimeHours": 9.0, "reworkRate": 0.16, "deployFrequency": 3.7 },
+      { "sprint": 22, "aiAdoption": 0.37, "prCycleTimeHours": 8.9, "reworkRate": 0.17, "deployFrequency": 3.7 },
+      { "sprint": 23, "aiAdoption": 0.41, "prCycleTimeHours": 8.8, "reworkRate": 0.17, "deployFrequency": 3.7 },
+      { "sprint": 24, "aiAdoption": 0.44, "prCycleTimeHours": 9.1, "reworkRate": 0.17, "deployFrequency": 3.8 }
+    ],
+    "notableMoments": [
+      { "status": "warning", "sprint": 24, "text": "PR cycle time regressed; adoption gains not translating to velocity" },
+      { "status": "warning", "sprint": 23, "text": "Survey flags tool-stack mismatch as top blocker (Scala/Spark)" },
+      { "status": "info", "sprint": 21, "text": "Onboarding session run; only 4 of 15 engineers attended" }
+    ]
+  },
+  {
+    "id": "delta",
+    "name": "Team Delta",
+    "engineers": 14,
+    "status": "healthy",
+    "topUseCase": "Incident Triage",
+    "topUseCaseShare": 0.27,
+    "currentSprint": {
+      "aiAdoption": 0.71,
+      "prCycleTimeHours": 5.5,
+      "prCycleTimeDelta": -0.19,
+      "deployFrequency": 6.4,
+      "reworkRate": 0.07,
+      "prsPerEngineer": 5.6,
+      "aiUsage": {
+        "codeCompletion": 0.31,
+        "testGeneration": 0.18,
+        "codeReview": 0.16,
+        "incidentTriage": 0.27,
+        "architectureReview": 0.08
+      }
+    },
+    "history": [
+      { "sprint": 17, "aiAdoption": 0.10, "prCycleTimeHours": 7.2, "reworkRate": 0.10, "deployFrequency": 4.0 },
+      { "sprint": 18, "aiAdoption": 0.22, "prCycleTimeHours": 6.9, "reworkRate": 0.10, "deployFrequency": 4.4 },
+      { "sprint": 19, "aiAdoption": 0.34, "prCycleTimeHours": 6.6, "reworkRate": 0.09, "deployFrequency": 4.9 },
+      { "sprint": 20, "aiAdoption": 0.45, "prCycleTimeHours": 6.3, "reworkRate": 0.09, "deployFrequency": 5.3 },
+      { "sprint": 21, "aiAdoption": 0.54, "prCycleTimeHours": 6.0, "reworkRate": 0.08, "deployFrequency": 5.7 },
+      { "sprint": 22, "aiAdoption": 0.62, "prCycleTimeHours": 5.8, "reworkRate": 0.08, "deployFrequency": 6.0 },
+      { "sprint": 23, "aiAdoption": 0.67, "prCycleTimeHours": 5.6, "reworkRate": 0.07, "deployFrequency": 6.2 },
+      { "sprint": 24, "aiAdoption": 0.71, "prCycleTimeHours": 5.5, "reworkRate": 0.07, "deployFrequency": 6.4 }
+    ],
+    "notableMoments": [
+      { "status": "success", "sprint": 24, "text": "Incident triage time cut by 41% with AI-assisted log summarization" },
+      { "status": "info", "sprint": 22, "text": "Team Delta authored internal playbook for AI-assisted on-call" }
+    ]
+  }
+]

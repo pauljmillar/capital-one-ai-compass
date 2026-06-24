@@ -1,0 +1,38 @@
+{
+  "orgWide": [
+    { "sprint": 1,  "codeCompletion": 0.04, "testGeneration": 0.00, "codeReview": 0.00, "incidentTriage": 0.00, "architectureReview": 0.00 },
+    { "sprint": 2,  "codeCompletion": 0.07, "testGeneration": 0.01, "codeReview": 0.00, "incidentTriage": 0.00, "architectureReview": 0.00 },
+    { "sprint": 3,  "codeCompletion": 0.10, "testGeneration": 0.02, "codeReview": 0.01, "incidentTriage": 0.00, "architectureReview": 0.00 },
+    { "sprint": 4,  "codeCompletion": 0.13, "testGeneration": 0.03, "codeReview": 0.01, "incidentTriage": 0.00, "architectureReview": 0.00 },
+    { "sprint": 5,  "codeCompletion": 0.17, "testGeneration": 0.04, "codeReview": 0.02, "incidentTriage": 0.01, "architectureReview": 0.00 },
+    { "sprint": 6,  "codeCompletion": 0.20, "testGeneration": 0.06, "codeReview": 0.03, "incidentTriage": 0.01, "architectureReview": 0.00 },
+    { "sprint": 7,  "codeCompletion": 0.22, "testGeneration": 0.07, "codeReview": 0.04, "incidentTriage": 0.02, "architectureReview": 0.01 },
+    { "sprint": 8,  "codeCompletion": 0.24, "testGeneration": 0.09, "codeReview": 0.05, "incidentTriage": 0.02, "architectureReview": 0.01 },
+    { "sprint": 9,  "codeCompletion": 0.25, "testGeneration": 0.10, "codeReview": 0.06, "incidentTriage": 0.03, "architectureReview": 0.01 },
+    { "sprint": 10, "codeCompletion": 0.27, "testGeneration": 0.12, "codeReview": 0.07, "incidentTriage": 0.04, "architectureReview": 0.02 },
+    { "sprint": 11, "codeCompletion": 0.28, "testGeneration": 0.13, "codeReview": 0.08, "incidentTriage": 0.04, "architectureReview": 0.02 },
+    { "sprint": 12, "codeCompletion": 0.29, "testGeneration": 0.14, "codeReview": 0.10, "incidentTriage": 0.05, "architectureReview": 0.03 },
+    { "sprint": 13, "codeCompletion": 0.30, "testGeneration": 0.15, "codeReview": 0.11, "incidentTriage": 0.06, "architectureReview": 0.03 },
+    { "sprint": 14, "codeCompletion": 0.31, "testGeneration": 0.16, "codeReview": 0.12, "incidentTriage": 0.07, "architectureReview": 0.04 },
+    { "sprint": 15, "codeCompletion": 0.32, "testGeneration": 0.17, "codeReview": 0.13, "incidentTriage": 0.07, "architectureReview": 0.04 },
+    { "sprint": 16, "codeCompletion": 0.33, "testGeneration": 0.18, "codeReview": 0.14, "incidentTriage": 0.08, "architectureReview": 0.05 },
+    { "sprint": 17, "codeCompletion": 0.34, "testGeneration": 0.19, "codeReview": 0.15, "incidentTriage": 0.09, "architectureReview": 0.06 },
+    { "sprint": 18, "codeCompletion": 0.35, "testGeneration": 0.19, "codeReview": 0.15, "incidentTriage": 0.10, "architectureReview": 0.06 },
+    { "sprint": 19, "codeCompletion": 0.36, "testGeneration": 0.20, "codeReview": 0.16, "incidentTriage": 0.10, "architectureReview": 0.07 },
+    { "sprint": 20, "codeCompletion": 0.36, "testGeneration": 0.20, "codeReview": 0.16, "incidentTriage": 0.11, "architectureReview": 0.08 },
+    { "sprint": 21, "codeCompletion": 0.37, "testGeneration": 0.21, "codeReview": 0.17, "incidentTriage": 0.11, "architectureReview": 0.08 },
+    { "sprint": 22, "codeCompletion": 0.37, "testGeneration": 0.21, "codeReview": 0.17, "incidentTriage": 0.12, "architectureReview": 0.09 },
+    { "sprint": 23, "codeCompletion": 0.38, "testGeneration": 0.22, "codeReview": 0.18, "incidentTriage": 0.12, "architectureReview": 0.09 },
+    { "sprint": 24, "codeCompletion": 0.38, "testGeneration": 0.22, "codeReview": 0.18, "incidentTriage": 0.12, "architectureReview": 0.10 }
+  ],
+  "blockers": [
+    { "label": "Tool suggestions feel irrelevant to our stack", "pct": 0.42 },
+    { "label": "Review overhead — AI code needs extra scrutiny", "pct": 0.31 },
+    { "label": "Workflow friction — tool not integrated with IDE", "pct": 0.18 },
+    { "label": "Privacy / IP concerns with cloud-based AI", "pct": 0.09 }
+  ],
+  "annotations": [
+    { "sprint": 18, "label": "Tool X deprecated" },
+    { "sprint": 12, "label": "Org-wide rollout" }
+  ]
+}

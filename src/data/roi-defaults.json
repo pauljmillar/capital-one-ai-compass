@@ -1,0 +1,14 @@
+{
+  "salary": 180000,
+  "hoursPerYear": 2080,
+  "toolCostPerSeatMonth": 39,
+  "licensedEngineers": 61,
+  "sprintsPerYear": 26,
+  "hoursSavedPerEngineerPerSprint": 3.2,
+  "breakdown": [
+    { "useCase": "Test generation",   "hrsPerSprint": 1.4, "adoption": 0.22, "contribution": 0.44 },
+    { "useCase": "Code review assist","hrsPerSprint": 0.9, "adoption": 0.18, "contribution": 0.28 },
+    { "useCase": "Incident triage",   "hrsPerSprint": 0.6, "adoption": 0.12, "contribution": 0.19 },
+    { "useCase": "Architecture review","hrsPerSprint": 0.3, "adoption": 0.10, "contribution": 0.09 }
+  ]
+}
